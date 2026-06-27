@@ -1,0 +1,4 @@
+"The perimeter is the total length of all sides of a shape."
+"The area of a rectangle = length * width."
+"Fractions represent parts of a whole."
+"An angle measures the turn between two lines"
